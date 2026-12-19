@@ -3,7 +3,6 @@
 //  TotLotter
 //
 //  Shows the user's submitted park reviews
-//  Created by Limbert Camilo on 5/6/26.
 //
 
 import SwiftUI

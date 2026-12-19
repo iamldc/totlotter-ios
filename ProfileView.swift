@@ -3,7 +3,6 @@
 //  TotLotter
 //
 //  Profile screen accessed from the tab bar (Screen 6)
-//  Created by Limbert Camilo on 5/8/26.
 //
 
 import StoreKit

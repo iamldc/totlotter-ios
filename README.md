@@ -83,11 +83,9 @@ https://www.iubenda.com/privacy-policy/69710755
 
 ---
 
-## Developer
+## TotLotter website
 
-Limbert Camilo
 https://iamldc.github.io
-https://www.linkedin.com/in/limbert-camilo-6369bb194
 
 ---
 
